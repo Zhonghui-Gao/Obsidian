@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "FasA",
       "SiStmicroelectronics",
       "SiQt",
       "SiEspressif",
-      "RiAlarmWarningLine",
-      "RiGameLine"
+      "RiAlarmWarningLine"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -48,5 +48,6 @@
   "03 Expertise/04 RMGateway": "RiAlarmWarningLine",
   "03 Expertise/05 ESP8266": "SiEspressif",
   "03 Expertise/06 QT": "SiQt",
-  "03 Expertise/07 STM32": "SiStmicroelectronics"
+  "03 Expertise/07 STM32": "SiStmicroelectronics",
+  "03 Expertise/08 AI_E": "FasA"
 }
