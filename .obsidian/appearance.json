@@ -3,8 +3,8 @@
   "cssTheme": "Blue Topaz",
   "theme": "obsidian",
   "baseFontSize": 19,
-  "interfaceFontFamily": "Maple Mono NF Medium,苹方-简,华康手札体W5P,JetBrains Mono",
-  "textFontFamily": "Maple Mono NF Medium,苹方-简,华康手札体W5P,JetBrains Mono,JetBrainsMonoNerdFontCompl NF",
+  "interfaceFontFamily": "Maple Mono NF Medium,JetBrains Mono",
+  "textFontFamily": "Maple Mono NF Medium,JetBrains Mono,JetBrainsMonoNerdFontCompl NF",
   "monospaceFontFamily": "Maple Mono NF Medium,JetBrains Mono",
   "baseFontSizeAction": true,
   "nativeMenus": false
