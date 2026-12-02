@@ -24,15 +24,17 @@
             }
           },
           {
-            "id": "e753f56e8dec97ff",
+            "id": "9d165ba2f9cd74f2",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.14.5"
+                "file": "02 Research/07 AI/paper/CCF.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.14.5"
+              "icon": "lucide-file",
+              "title": "CCF"
             }
           }
         ],
@@ -211,8 +213,18 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "e753f56e8dec97ff",
+  "active": "9d165ba2f9cd74f2",
   "lastOpenFiles": [
+    "02 Research/07 AI/paper/中文.md",
+    "02 Research/07 AI/paper/开题调研报告.md",
+    "02 Research/07 AI/paper/大论文.md",
+    "02 Research/07 AI/paper/毕业论文.md",
+    "02 Research/07 AI/paper/gao.md",
+    "02 Research/07 AI/paper/CCF.md",
+    "02 Research/07 AI/EduAgent/构思.md",
+    "03 Expertise/02 armbian/上手/uboot + kernel 启动动画.md",
+    "03 Expertise/02 armbian/上手/Qt Gstreamer.md",
+    "03 Expertise/02 armbian/上手/小学期国产芯片hm3568.md",
     "01 Homepage/Homepage.md",
     "03 Expertise/08 AI_E/skills.md",
     "02 Research/01 paper/通信协议.md",
@@ -231,8 +243,6 @@
     "03 Expertise/Learning Plan.md",
     "03 Expertise/面试.md",
     "03 Expertise/教资.md",
-    "02 Research/07 AI/paper/毕业论文.md",
-    "02 Research/07 AI/EduAgent/构思.md",
     "03 Expertise/02 armbian/任务/06 内核修改.md",
     "03 Expertise/02 armbian/任务/05 交叉编译文件系统及docker.md",
     "03 Expertise/02 armbian/任务/01 系统启动.md",
@@ -242,14 +252,6 @@
     "03 Expertise/01 Verilog HDL/笔记/Verilog 语法.md",
     "03 Expertise/02 armbian/操作/kernel 6.4.16.md",
     "03 Expertise/02 armbian/操作/linux阅读源码.md",
-    "03 Expertise/02 armbian/操作/rk3568 网络搭建.md",
-    "03 Expertise/02 armbian/任务/02 uboot与内核之间的关系.md",
-    "03 Expertise/02 armbian/任务/03 自定义uboot及内核的流程.md",
-    "03 Expertise/02 armbian/任务/04 uefi和grub启动器的工作原理.md",
-    "03 Expertise/02 armbian/上手/rk3568/设备树/串口uart.md",
-    "03 Expertise/05 ESP8266/环境配置.md",
-    "03 Expertise/01 Verilog HDL/笔记/模块和端口.md",
-    "03 Expertise/01 Verilog HDL/笔记/门级建模.md",
     "02 Research/07 AI/EduAgent",
     "未命名 1.base",
     "未命名 2.base",
