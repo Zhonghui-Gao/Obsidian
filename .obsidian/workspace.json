@@ -24,17 +24,15 @@
             }
           },
           {
-            "id": "92d248be43c66702",
+            "id": "e753f56e8dec97ff",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "release-notes",
               "state": {
-                "file": "03 Expertise/08 AI_E/skills.md",
-                "mode": "source",
-                "source": false
+                "currentVersion": "1.14.5"
               },
-              "icon": "lucide-file",
-              "title": "skills"
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.14.5"
             }
           }
         ],
@@ -213,11 +211,11 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "92d248be43c66702",
+  "active": "e753f56e8dec97ff",
   "lastOpenFiles": [
     "01 Homepage/Homepage.md",
-    "02 Research/01 paper/通信协议.md",
     "03 Expertise/08 AI_E/skills.md",
+    "02 Research/01 paper/通信协议.md",
     "03 Expertise/08 AI_E",
     "04 Image/yolo/Pasted image 20241114211512.png",
     "04 Image/paper/Pasted Image 20251029154124_583.png",
