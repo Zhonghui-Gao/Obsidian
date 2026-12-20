@@ -27,12 +27,14 @@
             "id": "d9f048ce229fded6",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "02 Research/09 blog/Shape-IOU.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "版本说明 1.15.1"
+              "icon": "lucide-file",
+              "title": "Shape-IOU"
             }
           }
         ],
@@ -211,20 +213,32 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "d9f048ce229fded6",
+  "active": "c7416abfbba7ebc7",
   "lastOpenFiles": [
-    "01 Homepage/Homepage.md",
+    "02 Research/07 AI/yolov8 修改/WIoU.md",
+    "02 Research/07 AI/newwork.md",
+    "02 Research/09 blog/Shape-IOU.md",
+    "02 Research/07 AI/yolov8 修改/PConv_Detect.md",
     "02 Research/07 AI/paper/CCF.md",
-    "02 Research/07 AI/paper/中文.md",
     "02 Research/07 AI/paper/开题调研报告.md",
     "02 Research/07 AI/paper/大论文.md",
     "02 Research/07 AI/paper/毕业论文.md",
-    "02 Research/07 AI/paper/gao.md",
+    "03 Expertise/08 AI_E/skills.md",
+    "03 Expertise/教资.md",
+    "02 Research/09 blog",
+    "03 Expertise/面试.md",
+    "03 Expertise/Learning Plan.md",
+    "03 Expertise/plan.md",
+    "03 Expertise/04 RMGateway/Readme.md",
+    "03 Expertise/04 RMGateway/任务.md",
+    "03 Expertise/04 RMGateway/bacnum.h.md",
     "02 Research/07 AI/EduAgent/构思.md",
+    "01 Homepage/Homepage.md",
+    "02 Research/07 AI/paper/中文.md",
+    "02 Research/07 AI/paper/gao.md",
     "03 Expertise/02 armbian/上手/uboot + kernel 启动动画.md",
     "03 Expertise/02 armbian/上手/Qt Gstreamer.md",
     "03 Expertise/02 armbian/上手/小学期国产芯片hm3568.md",
-    "03 Expertise/08 AI_E/skills.md",
     "02 Research/01 paper/通信协议.md",
     "03 Expertise/08 AI_E",
     "04 Image/yolo/Pasted image 20241114211512.png",
@@ -237,19 +251,8 @@
     "04 Image/paper/Pasted Image 20251029154533_672.png",
     "04 Image/yolo/Pasted image 20260330141010.png",
     "04 Image/yolo/Pasted Image 20260329163007_920.png",
-    "03 Expertise/plan.md",
-    "03 Expertise/Learning Plan.md",
-    "03 Expertise/面试.md",
-    "03 Expertise/教资.md",
     "03 Expertise/02 armbian/任务/06 内核修改.md",
     "03 Expertise/02 armbian/任务/05 交叉编译文件系统及docker.md",
-    "03 Expertise/02 armbian/任务/01 系统启动.md",
-    "03 Expertise/02 armbian/操作/buildroot.md",
-    "03 Expertise/02 armbian/操作/烧录+linux环境.md",
-    "03 Expertise/02 armbian/操作/编译问题.md",
-    "03 Expertise/01 Verilog HDL/笔记/Verilog 语法.md",
-    "03 Expertise/02 armbian/操作/kernel 6.4.16.md",
-    "03 Expertise/02 armbian/操作/linux阅读源码.md",
     "02 Research/07 AI/EduAgent",
     "未命名 1.base",
     "未命名 2.base",
@@ -258,7 +261,6 @@
     "04 Image/paper",
     "03 Expertise/07 STM32",
     "03 Expertise/06 QT",
-    "04 Image/esp32",
     "01个人主页/未命名.canvas",
     "专业知识/未命名.canvas"
   ]
