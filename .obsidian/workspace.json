@@ -215,6 +215,8 @@
   },
   "active": "d9f048ce229fded6",
   "lastOpenFiles": [
+    "02 Research/09 blog/01 硬件与信号/离线偷拍摄像头是如何被听到的-晶振电磁泄漏检测原理.md",
+    "02 Research/09 blog/01 硬件与信号",
     "02 Research/07 AI/yolov8 修改/超参数设置.md",
     "02 Research/07 AI/yolov8 修改/PConv_Detect.md",
     "02 Research/07 AI/yolov8 修改/WIoU.md",
@@ -240,7 +242,6 @@
     "03 Expertise/04 RMGateway/bacnum.h.md",
     "03 Expertise/04 RMGateway/任务.md",
     "03 Expertise/02 armbian/上手/uboot + kernel 启动动画.md",
-    "03 Expertise/02 armbian/上手/Qt Gstreamer.md",
     "02 Research/09 blog",
     "03 Expertise/08 AI_E",
     "04 Image/yolo/Pasted image 20241114211512.png",
@@ -260,7 +261,6 @@
     "02 Research/07 AI/skill",
     "04 Image/paper",
     "03 Expertise/07 STM32",
-    "03 Expertise/06 QT",
     "01个人主页/未命名.canvas",
     "专业知识/未命名.canvas"
   ]
