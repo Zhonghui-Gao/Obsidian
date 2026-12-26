@@ -16,14 +16,35 @@
               "state": {
                 "file": "01 Homepage/Homepage.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
               "title": "Homepage"
             }
+          },
+          {
+            "id": "2c08321a0c2ba8a4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Research/07 AI/paper/新方案.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "新方案"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -198,10 +219,17 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "2c08321a0c2ba8a4",
   "lastOpenFiles": [
-    "02 Research/09 blog/01 硬件与信号/离线偷拍摄像头是如何被听到的-晶振电磁泄漏检测原理.md",
+    "f50ae0188e5c83a6d7cde73ce8f0a4b8.jpg",
+    "Pasted image 20261227010457.png",
+    "eebc6903f152c0769dad4920d16b202b.png",
+    "0f6d5c6acf3fa46706afedb6586cb30a.png",
+    "01 Homepage/Homepage.md",
+    "02 Research/07 AI/paper/新方案.md",
+    "02 Research/07 AI/paper/gao.md",
     "02 Research/07 AI/skill/汇报.md",
+    "02 Research/09 blog/01 硬件与信号/离线偷拍摄像头是如何被听到的-晶振电磁泄漏检测原理.md",
     "02 Research/09 blog/01 硬件与信号",
     "02 Research/07 AI/yolov8 修改/超参数设置.md",
     "02 Research/07 AI/yolov8 修改/PConv_Detect.md",
@@ -223,10 +251,6 @@
     "03 Expertise/08 AI_E/skills.md",
     "03 Expertise/07 STM32/基础.md",
     "03 Expertise/06 QT/ISS.md",
-    "03 Expertise/06 QT/C++ & QT.md",
-    "03 Expertise/04 RMGateway/Readme.md",
-    "03 Expertise/04 RMGateway/bacnum.h.md",
-    "03 Expertise/04 RMGateway/任务.md",
     "02 Research/09 blog",
     "03 Expertise/08 AI_E",
     "04 Image/yolo/Pasted image 20241114211512.png",
@@ -236,9 +260,6 @@
     "04 Image/paper/Pasted Image 20251029152038_211.png",
     "04 Image/paper/Pasted Image 20251029151937_082.png",
     "04 Image/paper/Pasted Image 20251029151609_676.png",
-    "04 Image/paper/Pasted Image 20251029154533_672.png",
-    "04 Image/yolo/Pasted image 20260330141010.png",
-    "04 Image/yolo/Pasted Image 20260329163007_920.png",
     "02 Research/07 AI/EduAgent",
     "未命名 1.base",
     "未命名 2.base",
