@@ -25,26 +25,8 @@
               "icon": "lucide-file",
               "title": "Homepage"
             }
-          },
-          {
-            "id": "cab4b83584a2f7a0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Research/07 AI/paper/数据类型.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "数据类型"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -219,10 +201,10 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "cab4b83584a2f7a0",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "02 Research/07 AI/paper/毕业论文.md",
     "02 Research/07 AI/paper/数据类型.md",
+    "02 Research/07 AI/paper/毕业论文.md",
     "02 Research/07 AI/paper/开题调研报告.md",
     "02 Research/07 AI/paper/中文.md",
     "02 Research/07 AI/paper/CCF.md",
